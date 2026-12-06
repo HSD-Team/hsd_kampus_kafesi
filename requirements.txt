@@ -1,0 +1,3 @@
+# Program yalnızca Python'un kendi modüllerini kullanır; bunlar test ve kontrol araçları.
+pytest==9.2.0
+ruff==0.17.6

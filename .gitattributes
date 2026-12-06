@@ -1,0 +1,2 @@
+# Metin dosyaları depoda LF satır sonuyla saklanır; Windows'ta Git bunları otomatik çevirir.
+* text=auto

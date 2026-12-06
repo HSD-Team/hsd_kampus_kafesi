@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "Çay", "price": 15.0, "category": "içecek"},
+  {"id": 2, "name": "Türk kahvesi", "price": 45.0, "category": "içecek"},
+  {"id": 3, "name": "Filtre kahve", "price": 55.0, "category": "içecek"},
+  {"id": 4, "name": "Latte", "price": 70.0, "category": "içecek"},
+  {"id": 5, "name": "Limonata", "price": 50.0, "category": "içecek"},
+  {"id": 6, "name": "Simit", "price": 20.0, "category": "yiyecek"},
+  {"id": 7, "name": "Poğaça", "price": 25.0, "category": "yiyecek"},
+  {"id": 8, "name": "Kaşarlı tost", "price": 60.0, "category": "yiyecek"},
+  {"id": 9, "name": "Tavuklu sandviç", "price": 75.0, "category": "yiyecek"},
+  {"id": 10, "name": "Kurabiye", "price": 30.0, "category": "tatlı"}
+]
